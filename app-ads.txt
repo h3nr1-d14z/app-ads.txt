@@ -1052,6 +1052,7 @@ gitberry.com,90scb,RESELLER
 goldbach-germany.de, Connekt, RESELLER
 goldbach-germany.de,BalloonLabs,RESELLER
 goldbach-germany.de,Connekt,RESELLER
+google.com, pub-2354777976686542, DIRECT, f08c47fec0942fa0
 google.com, pub-1067374679252537, RESELLER, f08c47fec0942fa0
 google.com, pub-2120922070307714, DIRECT, f08c47fec0942fa0
 google.com, pub-2749054827332983, RESELLER, f08c47fec0942fa0
